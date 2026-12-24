@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:fd7036b54f3a7580b4fde575@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261216T183000Z
 DTEND:20261216T184500Z
 SUMMARY:📱 Alpha · Historia 12:30 PM
@@ -28,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ee8b9813f31c4bd0f5574f2b@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261216T183000Z
 DTEND:20261216T184500Z
 SUMMARY:📱 Outer · Historia 12:30 PM
@@ -45,21 +45,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:68797914883237d3b70aa319@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261216T190000Z
 DTEND:20261216T191500Z
-SUMMARY:🖼️ Outer · Carrusel 1:00 PM · ❌ IG · ❌ TikTok
-DESCRIPTION:Estado: ❌ No publicado\nRedes: IG + TikTok\nInstagram: ❌ no
-  publicado → reprogramado al mié 30-dic\nTikTok: ❌ no publicado → r
- eprogramado al mié 30-dic\nCaption y archivo: en Telegram (/hoy) o en la 
- app.
+SUMMARY:🖼️ Outer · Carrusel 1:00 PM · ❌ IG · ✅ TikTok
+DESCRIPTION:Estado: ✅ Publicado\nRedes: IG + TikTok\nInstagram: ❌ no pu
+ blicado → reprogramado al mié 30-dic\nTikTok: ✅ publicado (buffer)\nC
+ aption y archivo: en Telegram (/hoy) o en la app.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ddcdd174eb241f88e82ccbbd@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261216T223000Z
 DTEND:20261216T224500Z
 SUMMARY:📱 Alpha · Historia 4:30 PM
@@ -76,7 +75,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:81ce2cc592a8584ff27b776f@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261216T223000Z
 DTEND:20261216T224500Z
 SUMMARY:📱 Outer · Historia 4:30 PM
@@ -93,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:60e3c9426d9eac4186cc1d59@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261217T013000Z
 DTEND:20261217T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM · ✅
@@ -106,7 +105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:54d27b794d58e8eab400459b@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261217T030000Z
 DTEND:20261217T031500Z
 SUMMARY:📱 Alpha · Historia 9:00 PM
@@ -123,7 +122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4270081ed666107fcbc27ea1@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261217T030000Z
 DTEND:20261217T031500Z
 SUMMARY:📱 Outer · Historia 9:00 PM
@@ -140,7 +139,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:33d1d3a0b7a9ab089086c2df@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261217T183000Z
 DTEND:20261217T184500Z
 SUMMARY:📱 Alpha · Historia 12:30 PM
@@ -157,7 +156,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:445eb91080661d975f5da83f@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261217T183000Z
 DTEND:20261217T184500Z
 SUMMARY:📱 Outer · Historia 12:30 PM
@@ -174,7 +173,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:669a8ea262df144b0d576264@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261217T190000Z
 DTEND:20261217T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM · ❌ IG · ❌ TikTok
@@ -187,7 +186,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4d647e212a9b492340cfa9cc@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261217T223000Z
 DTEND:20261217T224500Z
 SUMMARY:📱 Alpha · Historia 4:30 PM
@@ -204,7 +203,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3c746a4d67a1b483a8ecf0b5@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261217T223000Z
 DTEND:20261217T224500Z
 SUMMARY:📱 Outer · Historia 4:30 PM
@@ -221,7 +220,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:682f6f11d46ae4b6be2489ce@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261218T013000Z
 DTEND:20261218T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM · ⏳ sin programar
@@ -239,7 +238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f3ddfa461b4614249d34a5bb@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261218T013000Z
 DTEND:20261218T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM · ✅
@@ -252,7 +251,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:574aa2c1a3a78279875aa5e1@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261218T030000Z
 DTEND:20261218T031500Z
 SUMMARY:📱 Alpha · Historia 9:00 PM
@@ -269,7 +268,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:665eaf5499986a18704c6101@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261218T030000Z
 DTEND:20261218T031500Z
 SUMMARY:📱 Outer · Historia 9:00 PM
@@ -286,7 +285,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecd0258f58469ba476d9b9d0@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261218T183000Z
 DTEND:20261218T184500Z
 SUMMARY:📱 Outer · Historia 12:30 PM
@@ -303,7 +302,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d40414d67c74ea064c30a3b1@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261218T190000Z
 DTEND:20261218T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM · ❌ IG · ❌ TikTok
@@ -317,7 +316,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32714786d33dc9f32fc85da8@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261218T223000Z
 DTEND:20261218T224500Z
 SUMMARY:📱 Outer · Historia 4:30 PM
@@ -334,20 +333,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:532b5b0918891696be4de728@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261219T013000Z
 DTEND:20261219T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM · ❌ IG · ❌ TikTok
 DESCRIPTION:Estado: ❌ No publicado\nRedes: IG + TikTok\nInstagram: ❌ no
-  publicado → reprogramado al mar 5-ene\nTikTok: ❌ no publicado → rep
- rogramado al mar 5-ene\nCaption y archivo: en Telegram (/hoy) o en la app.
+  publicado → reprogramado al vie 8-ene\nTikTok: ❌ no publicado → rep
+ rogramado al vie 8-ene\nCaption y archivo: en Telegram (/hoy) o en la app.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cf9f668e8b8df9008cf17634@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261219T030000Z
 DTEND:20261219T031500Z
 SUMMARY:📱 Outer · Historia 9:00 PM
@@ -364,7 +363,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5738240d3fdd841dfc8dc511@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261219T183000Z
 DTEND:20261219T184500Z
 SUMMARY:📱 Alpha · Historia 12:30 PM
@@ -381,7 +380,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cb283e710e9da39b88b23eb6@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261219T183000Z
 DTEND:20261219T184500Z
 SUMMARY:📱 Outer · Historia 12:30 PM
@@ -398,7 +397,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8b818d34027cbb209f4f9887@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261219T190000Z
 DTEND:20261219T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM · ❌ IG · ❌ TikTok
@@ -411,7 +410,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e8973667fc7743b6c346936e@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261219T223000Z
 DTEND:20261219T224500Z
 SUMMARY:📱 Alpha · Historia 4:30 PM
@@ -428,7 +427,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:797e259f396a79c10a802686@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261219T223000Z
 DTEND:20261219T224500Z
 SUMMARY:📱 Outer · Historia 4:30 PM
@@ -445,7 +444,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4446635f402bd88fa69f08@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261220T013000Z
 DTEND:20261220T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM · ✅
@@ -458,7 +457,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6dcc36a96e67a8841a4b25a1@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261220T030000Z
 DTEND:20261220T031500Z
 SUMMARY:📱 Alpha · Historia 9:00 PM
@@ -475,7 +474,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:29b28d0873ff7000d421ae05@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261220T030000Z
 DTEND:20261220T031500Z
 SUMMARY:📱 Outer · Historia 9:00 PM
@@ -492,7 +491,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9a76f71305559667cb34c99b@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261220T183000Z
 DTEND:20261220T184500Z
 SUMMARY:📱 Alpha · Historia 12:30 PM
@@ -509,7 +508,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:98bdbb34e32a0a6f0d44bd1f@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261220T183000Z
 DTEND:20261220T184500Z
 SUMMARY:📱 Outer · Historia 12:30 PM
@@ -526,7 +525,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1e832220833bfa820ed6d774@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261220T190000Z
 DTEND:20261220T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM · ❌ IG · ❌ TikTok
@@ -539,7 +538,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:305e9eca1bcf66c8d6293f44@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261220T223000Z
 DTEND:20261220T224500Z
 SUMMARY:📱 Alpha · Historia 4:30 PM
@@ -556,7 +555,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:294a4b71eb7cdd2e840a41be@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261220T223000Z
 DTEND:20261220T224500Z
 SUMMARY:📱 Outer · Historia 4:30 PM
@@ -573,13 +572,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:21aca02c39e50503ae8c8224@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261221T013000Z
 DTEND:20261221T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM · ❌ IG · ❌ TikTok
 DESCRIPTION:Estado: ❌ No publicado\nRedes: IG + TikTok\nInstagram: ❌ no
-  publicado → reprogramado al mié 6-ene\nTikTok: ❌ no publicado → re
- programado al mié 6-ene\nCaption y archivo: en Telegram (/hoy) o en la ap
+  publicado → reprogramado al sáb 9-ene\nTikTok: ❌ no publicado → re
+ programado al sáb 9-ene\nCaption y archivo: en Telegram (/hoy) o en la ap
  p.
 CATEGORIES:Outer
 STATUS:CONFIRMED
@@ -587,7 +586,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dc1e0bd11ff18aeb5e0fa19e@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261221T030000Z
 DTEND:20261221T031500Z
 SUMMARY:📱 Alpha · Historia 9:00 PM
@@ -604,7 +603,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:31b658c53f1733f6009538aa@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261221T030000Z
 DTEND:20261221T031500Z
 SUMMARY:📱 Outer · Historia 9:00 PM
@@ -621,7 +620,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f87792078e60f73510e8d087@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261221T183000Z
 DTEND:20261221T184500Z
 SUMMARY:📱 Alpha · Historia 12:30 PM
@@ -638,7 +637,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:03c99490863c2d004c523767@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261221T183000Z
 DTEND:20261221T184500Z
 SUMMARY:📱 Outer · Historia 12:30 PM
@@ -655,27 +654,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:88cf3e6c2399a8132435cd39@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261221T190000Z
 DTEND:20261221T191500Z
-SUMMARY:🖼️ Outer · Carrusel 1:00 PM · ❓ IG · ❓ TikTok
-DESCRIPTION:Estado: 📅 Programado en Buffer\nRedes: IG + TikTok\nInstagra
- m: ❓ sin confirmar (pregunta en Telegram)\nTikTok: ❓ sin confirmar (pr
- egunta en Telegram)\n🎵 Ponle música en IG y TikTok\nCaption y archivo:
-  en Telegram (/hoy) o en la app.
+SUMMARY:🖼️ Outer · Carrusel 1:00 PM · ❌ IG · ❌ TikTok
+DESCRIPTION:Estado: ❌ No publicado\nRedes: IG + TikTok\nInstagram: ❌ no
+  publicado → reprogramado al mar 5-ene\nTikTok: ❌ no publicado → rep
+ rogramado al mar 5-ene\nCaption y archivo: en Telegram (/hoy) o en la app.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:En 15 min: 🖼️ Outer · Carrusel 1:00 PM · ❓ IG · ❓ T
- ikTok. 🎵 Ponle música en IG y TikTok
-TRIGGER:-PT15M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:94f2eeafe255116f6f14d838@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261221T223000Z
 DTEND:20261221T224500Z
 SUMMARY:📱 Alpha · Historia 4:30 PM
@@ -692,7 +684,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e013196722cbd6a144c7e31e@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261221T223000Z
 DTEND:20261221T224500Z
 SUMMARY:📱 Outer · Historia 4:30 PM
@@ -709,27 +701,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:22bade0fbcbab2b0f2feb48c@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261222T013000Z
 DTEND:20261222T014500Z
-SUMMARY:🎬 Outer · Reel 7:30 PM · ❓ IG · ❓ TikTok
-DESCRIPTION:Estado: 📅 Programado en Buffer\nRedes: IG + TikTok\nInstagra
- m: ❓ sin confirmar (pregunta en Telegram)\nTikTok: ❓ sin confirmar (pr
- egunta en Telegram)\n🎵 Ponle música en IG y TikTok\nCaption y archivo:
-  en Telegram (/hoy) o en la app.
+SUMMARY:🎬 Outer · Reel 7:30 PM · ❌ IG · ❌ TikTok
+DESCRIPTION:Estado: ❌ No publicado\nRedes: IG + TikTok\nInstagram: ❌ no
+  publicado → reprogramado al dom 10-ene\nTikTok: ❌ no publicado → re
+ programado al dom 10-ene\nCaption y archivo: en Telegram (/hoy) o en la ap
+ p.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM · ❓ IG · ❓ TikTok. 
- 🎵 Ponle música en IG y TikTok
-TRIGGER:-PT15M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8a7f7309865aff8689525dca@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261222T030000Z
 DTEND:20261222T031500Z
 SUMMARY:📱 Alpha · Historia 9:00 PM
@@ -746,7 +732,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3f2bbca3066bf29530eae718@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261222T030000Z
 DTEND:20261222T031500Z
 SUMMARY:📱 Outer · Historia 9:00 PM
@@ -763,7 +749,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d8b7111b90c1666a22ffaa79@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261222T183000Z
 DTEND:20261222T184500Z
 SUMMARY:📱 Alpha · Historia 12:30 PM
@@ -780,7 +766,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c6d5ea13ac173f1a4df8832e@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261222T183000Z
 DTEND:20261222T184500Z
 SUMMARY:📱 Outer · Historia 12:30 PM
@@ -797,27 +783,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:64b89c43342d2f4d504fef4c@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261222T190000Z
 DTEND:20261222T191500Z
-SUMMARY:🖼️ Outer · Carrusel 1:00 PM · ❓ IG · ❓ TikTok
-DESCRIPTION:Estado: 📅 Programado en Buffer\nRedes: IG + TikTok\nInstagra
- m: ❓ sin confirmar (pregunta en Telegram)\nTikTok: ❓ sin confirmar (pr
- egunta en Telegram)\n🎵 Ponle música en IG y TikTok\nCaption y archivo:
-  en Telegram (/hoy) o en la app.
+SUMMARY:🖼️ Outer · Carrusel 1:00 PM · ❌ IG · ❌ TikTok
+DESCRIPTION:Estado: ❌ No publicado\nRedes: IG + TikTok\nInstagram: ❌ no
+  publicado → reprogramado al mié 6-ene\nTikTok: ❌ no publicado → re
+ programado al mié 6-ene\nCaption y archivo: en Telegram (/hoy) o en la ap
+ p.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:En 15 min: 🖼️ Outer · Carrusel 1:00 PM · ❓ IG · ❓ T
- ikTok. 🎵 Ponle música en IG y TikTok
-TRIGGER:-PT15M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0bfe46d07e54190878901731@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261222T223000Z
 DTEND:20261222T224500Z
 SUMMARY:📱 Alpha · Historia 4:30 PM
@@ -834,7 +814,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cfe3ce5b6160097a988d9e3f@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261222T223000Z
 DTEND:20261222T224500Z
 SUMMARY:📱 Outer · Historia 4:30 PM
@@ -851,27 +831,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3fd400676b00d3dab2189d33@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261223T013000Z
 DTEND:20261223T014500Z
-SUMMARY:🎬 Outer · Reel 7:30 PM · ❓ IG · ❓ TikTok
-DESCRIPTION:Estado: 📅 Programado en Buffer\nRedes: IG + TikTok\nInstagra
- m: ❓ sin confirmar (pregunta en Telegram)\nTikTok: ❓ sin confirmar (pr
- egunta en Telegram)\n🎵 Ponle música en IG y TikTok\nCaption y archivo:
-  en Telegram (/hoy) o en la app.
+SUMMARY:🎬 Outer · Reel 7:30 PM · ❌ IG · ❌ TikTok
+DESCRIPTION:Estado: ❌ No publicado\nRedes: IG + TikTok\nInstagram: ❌ no
+  publicado → reprogramado al lun 11-ene\nTikTok: ❌ no publicado → re
+ programado al lun 11-ene\nCaption y archivo: en Telegram (/hoy) o en la ap
+ p.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM · ❓ IG · ❓ TikTok. 
- 🎵 Ponle música en IG y TikTok
-TRIGGER:-PT15M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:beb7ab01a9dfeb548988cd47@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261223T030000Z
 DTEND:20261223T031500Z
 SUMMARY:📱 Alpha · Historia 9:00 PM
@@ -888,7 +862,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4bc0e6ca77ec723471289e65@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261223T030000Z
 DTEND:20261223T031500Z
 SUMMARY:📱 Outer · Historia 9:00 PM
@@ -905,7 +879,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c24384f5accf80597377506d@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261223T183000Z
 DTEND:20261223T184500Z
 SUMMARY:📱 Alpha · Historia 12:30 PM
@@ -922,7 +896,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:552168893c55e32b18484d44@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261223T183000Z
 DTEND:20261223T184500Z
 SUMMARY:📱 Outer · Historia 12:30 PM
@@ -939,26 +913,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7c51af20e875bbc06911a1ab@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261223T190000Z
 DTEND:20261223T191500Z
-SUMMARY:🖼️ Outer · Carrusel 1:00 PM
-DESCRIPTION:Estado: 📅 Programado en Buffer\nRedes: IG + TikTok\n🎵 Pon
- le música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la a
- pp.
+SUMMARY:🖼️ Outer · Carrusel 1:00 PM · ❌ IG · ❌ TikTok
+DESCRIPTION:Estado: ❌ No publicado\nRedes: IG + TikTok\nInstagram: ❌ no
+  publicado → reprogramado al jue 7-ene\nTikTok: ❌ no publicado → rep
+ rogramado al jue 7-ene\nCaption y archivo: en Telegram (/hoy) o en la app.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:En 15 min: 🖼️ Outer · Carrusel 1:00 PM. 🎵 Ponle músic
- a en IG y TikTok
-TRIGGER:-PT15M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cf38205d8ccccd7481cb653f@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261223T223000Z
 DTEND:20261223T224500Z
 SUMMARY:📱 Alpha · Historia 4:30 PM
@@ -975,7 +943,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ff5e060809d112715f8f2d18@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261223T223000Z
 DTEND:20261223T224500Z
 SUMMARY:📱 Outer · Historia 4:30 PM
@@ -992,7 +960,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f9cdae4e050574ac56376f6e@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261224T000000Z
 DTEND:20261224T001500Z
 SUMMARY:🖼️ Outer · Carrusel 6:00 PM · ⏳ sin programar
@@ -1010,26 +978,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e6ae81b151b905dd071dfabb@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261224T013000Z
 DTEND:20261224T014500Z
-SUMMARY:🎬 Outer · Reel 7:30 PM
-DESCRIPTION:Estado: 📅 Programado en Buffer\nRedes: IG + TikTok\n🎵 Pon
- le música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la a
- pp.
+SUMMARY:🎬 Outer · Reel 7:30 PM · ❌ IG · ❌ TikTok
+DESCRIPTION:Estado: ❌ No publicado\nRedes: IG + TikTok\nInstagram: ❌ no
+  publicado → reprogramado al mar 12-ene\nTikTok: ❌ no publicado → re
+ programado al mar 12-ene\nCaption y archivo: en Telegram (/hoy) o en la ap
+ p.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM. 🎵 Ponle música en IG
-  y TikTok
-TRIGGER:-PT15M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0b6773b2fe9f7afe605deea3@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261224T030000Z
 DTEND:20261224T031500Z
 SUMMARY:📱 Alpha · Historia 9:00 PM
@@ -1046,7 +1009,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:78303e87f24732f97dda1684@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261224T030000Z
 DTEND:20261224T031500Z
 SUMMARY:📱 Outer · Historia 9:00 PM
@@ -1063,7 +1026,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bb09479cb66b3ba88131d1d0@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261224T190000Z
 DTEND:20261224T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM
@@ -1082,7 +1045,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:af956f721333b50ccfa4b662@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261225T000000Z
 DTEND:20261225T001500Z
 SUMMARY:🖼️ Outer · Carrusel 6:00 PM · ⏳ sin programar
@@ -1099,8 +1062,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:59fc2d46b87c5741c727b822@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+UID:d46b59b8341718c798c9bef0@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
 DTSTART:20261225T013000Z
 DTEND:20261225T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM
@@ -1119,7 +1082,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:daccb6b2d56dfb848281dfd4@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261225T190000Z
 DTEND:20261225T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM
@@ -1138,7 +1101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d2227894a73c84b4cbf2cbbb@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261226T000000Z
 DTEND:20261226T001500Z
 SUMMARY:🖼️ Outer · Carrusel 6:00 PM · ⏳ sin programar
@@ -1155,8 +1118,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:24155a993b1abc10885856b2@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+UID:e533e289602eb31aa288937a@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
 DTSTART:20261226T013000Z
 DTEND:20261226T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM
@@ -1175,7 +1138,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:76e44d79df66331ca5f74c0b@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261226T190000Z
 DTEND:20261226T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM · 🔁
@@ -1195,7 +1158,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:62921069108b4f9ecbe1e5bf@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261227T000000Z
 DTEND:20261227T001500Z
 SUMMARY:🖼️ Outer · Carrusel 6:00 PM · ⏳ sin programar
@@ -1212,28 +1175,26 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ad7f6eec4ede77e85d1894e0@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+UID:d236bedc84ea967061d8fe7a@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
 DTSTART:20261227T013000Z
 DTEND:20261227T014500Z
-SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
-DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
- ado: no se publicó el mar 8-dic 5:00 PM (reprogramación 1 de 2)\n🎵 Po
- nle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la 
- app.
+SUMMARY:🎬 Outer · Reel 7:30 PM · ⏳ sin programar
+DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🎵 Ponle mú
+ sica en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la app.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin progra
- mar. 🎵 Ponle música en IG y TikTok
+DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM · ⏳ sin programar. 
+ 🎵 Ponle música en IG y TikTok
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:37721fb70b5c7961ccf584a5@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261227T190000Z
 DTEND:20261227T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM · 🔁 · ⏳ sin programar
@@ -1253,7 +1214,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cd8389528d2513c8f8635823@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261228T000000Z
 DTEND:20261228T001500Z
 SUMMARY:🖼️ Outer · Carrusel 6:00 PM · ⏳ sin programar
@@ -1270,28 +1231,27 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c6d410bd8f47607b6c68394e@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+UID:79ea72e2c2bee2fdd9c9faa6@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
 DTSTART:20261228T013000Z
 DTEND:20261228T014500Z
-SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
-DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
- ado: no se publicó el mié 9-dic 12:30 PM (reprogramación 1 de 2)\n🎵 
- Ponle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en l
- a app.
+SUMMARY:🎬 Outer · Reel 7:30 PM
+DESCRIPTION:Estado: 📅 Programado en Buffer\nRedes: IG + TikTok\n🎵 Pon
+ le música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la a
+ pp.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin progra
- mar. 🎵 Ponle música en IG y TikTok
+DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM. 🎵 Ponle música en IG
+  y TikTok
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0ce28c9afb0dfd721b16bab3@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261228T190000Z
 DTEND:20261228T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM · 🔁 · ⏳ sin programar
@@ -1311,7 +1271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1d1c6dc2887d11a7c5a307a2@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261229T000000Z
 DTEND:20261229T001500Z
 SUMMARY:🖼️ Outer · Carrusel 6:00 PM · ⏳ sin programar
@@ -1328,28 +1288,27 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3b47460998d30754e187f456@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+UID:23f601f953387576094481c8@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
 DTSTART:20261229T013000Z
 DTEND:20261229T014500Z
-SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
-DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
- ado: no se publicó el mié 9-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
- onle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la
-  app.
+SUMMARY:🎬 Outer · Reel 7:30 PM
+DESCRIPTION:Estado: 📅 Programado en Buffer\nRedes: IG + TikTok\n🎵 Pon
+ le música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la a
+ pp.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin progra
- mar. 🎵 Ponle música en IG y TikTok
+DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM. 🎵 Ponle música en IG
+  y TikTok
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:769be654ec5698df1bdd8c4d@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261229T190000Z
 DTEND:20261229T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM · 🔁 · ⏳ sin programar
@@ -1369,7 +1328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:96201456c89d41de71ce32c2@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261230T000000Z
 DTEND:20261230T001500Z
 SUMMARY:🖼️ Outer · Carrusel 6:00 PM · ⏳ sin programar
@@ -1386,15 +1345,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ed6e0b0b18a6f0c08c81581e@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+UID:4a2fd7f7ca07d1fa09b0f9b0@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
 DTSTART:20261230T013000Z
 DTEND:20261230T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
 DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
- ado: no se publicó el jue 10-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
- onle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la
-  app.
+ ado: no se publicó el mar 8-dic 5:00 PM (reprogramación 1 de 2)\n🎵 Po
+ nle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la 
+ app.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1407,14 +1366,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d8b6c5da0050bcdf9b80cdaf@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261230T190000Z
 DTEND:20261230T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM · 🔁 · ⏳ sin programar
-DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
- ado: no se publicó el mié 16-dic 1:00 PM (reprogramación 1 de 2)\n🎵 
- Ponle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en l
- a app.
+DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG\n🔁 Reprogramado: no s
+ e publicó el mié 16-dic 1:00 PM (reprogramación 1 de 2)\n🎵 Ponle mú
+ sica en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la app.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1427,7 +1385,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:59d4dba2c8a30b076741e70c@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261231T000000Z
 DTEND:20261231T001500Z
 SUMMARY:🖼️ Outer · Carrusel 6:00 PM · ⏳ sin programar
@@ -1444,15 +1402,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3fac2e88f0d2dff5b58ec05d@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+UID:1c5bb4960b40a3cdcee46112@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
 DTSTART:20261231T013000Z
 DTEND:20261231T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
 DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
- ado: no se publicó el vie 11-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
- onle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la
-  app.
+ ado: no se publicó el mié 9-dic 12:30 PM (reprogramación 1 de 2)\n🎵 
+ Ponle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en l
+ a app.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1465,7 +1423,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2fa134394f39af92b86b5fa2@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20261231T190000Z
 DTEND:20261231T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM · 🔁 · ⏳ sin programar
@@ -1483,15 +1441,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:589ae9aeed44c377333b547d@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+UID:4c8506f2225524ef5866dea8@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
 DTSTART:20270101T013000Z
 DTEND:20270101T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
 DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
- ado: no se publicó el sáb 12-dic 7:30 PM (reprogramación 1 de 2)\n🎵 
- Ponle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en l
- a app.
+ ado: no se publicó el mié 9-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
+ onle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la
+  app.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1504,7 +1462,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4469bc31045e79332a157ce9@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20270101T190000Z
 DTEND:20270101T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM · 🔁 · ⏳ sin programar
@@ -1523,13 +1481,13 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:cd024ca6ec62f3ab8dfd5667@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+UID:69719f9cbb3f760fbcb2db23@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
 DTSTART:20270102T013000Z
 DTEND:20270102T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
 DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
- ado: no se publicó el dom 13-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
+ ado: no se publicó el jue 10-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
  onle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la
   app.
 CATEGORIES:Outer
@@ -1544,7 +1502,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ba11b62406f32efa24b95119@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20270102T190000Z
 DTEND:20270102T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM · 🔁 · ⏳ sin programar
@@ -1563,13 +1521,13 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:259814e1e43199e0ef63b349@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+UID:4b0fdb0cd27f1fdec414e8ad@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
 DTSTART:20270103T013000Z
 DTEND:20270103T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
 DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
- ado: no se publicó el lun 14-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
+ ado: no se publicó el vie 11-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
  onle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la
   app.
 CATEGORIES:Outer
@@ -1584,7 +1542,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a3b151c367dcd303be209f91@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20270103T190000Z
 DTEND:20270103T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM · 🔁 · ⏳ sin programar
@@ -1603,15 +1561,15 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d038d24fbc229e85541a0eec@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+UID:4890f051e874f23f92c6fa36@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
 DTSTART:20270104T013000Z
 DTEND:20270104T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
 DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
- ado: no se publicó el mar 15-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
- onle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la
-  app.
+ ado: no se publicó el sáb 12-dic 7:30 PM (reprogramación 1 de 2)\n🎵 
+ Ponle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en l
+ a app.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1624,7 +1582,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cf663a6ab25313fd71d15f7f@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+DTSTAMP:20261224T032004Z
 DTSTART:20270104T190000Z
 DTEND:20270104T191500Z
 SUMMARY:🖼️ Outer · Carrusel 1:00 PM · 🔁 · ⏳ sin programar
@@ -1643,10 +1601,130 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:67198444386705e735ff6492@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
+UID:cf8fed970edf0ac02e6606c9@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
 DTSTART:20270105T013000Z
 DTEND:20270105T014500Z
+SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
+DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
+ ado: no se publicó el dom 13-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
+ onle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la
+  app.
+CATEGORIES:Outer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin progra
+ mar. 🎵 Ponle música en IG y TikTok
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:627cb0329e5556f599cc0fbe@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
+DTSTART:20270105T190000Z
+DTEND:20270105T191500Z
+SUMMARY:🖼️ Outer · Carrusel 1:00 PM · 🔁 · ⏳ sin programar
+DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
+ ado: no se publicó el lun 21-dic 1:00 PM (reprogramación 1 de 2)\n🎵 P
+ onle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la
+  app.
+CATEGORIES:Outer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 15 min: 🖼️ Outer · Carrusel 1:00 PM · 🔁 · ⏳ sin
+  programar. 🎵 Ponle música en IG y TikTok
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0a8a43f832a0ea0d46bb6c4f@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
+DTSTART:20270106T013000Z
+DTEND:20270106T014500Z
+SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
+DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
+ ado: no se publicó el lun 14-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
+ onle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la
+  app.
+CATEGORIES:Outer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin progra
+ mar. 🎵 Ponle música en IG y TikTok
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b4405f56364bbd6875505f1a@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
+DTSTART:20270106T190000Z
+DTEND:20270106T191500Z
+SUMMARY:🖼️ Outer · Carrusel 1:00 PM · 🔁 · ⏳ sin programar
+DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
+ ado: no se publicó el mar 22-dic 1:00 PM (reprogramación 1 de 2)\n🎵 P
+ onle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la
+  app.
+CATEGORIES:Outer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 15 min: 🖼️ Outer · Carrusel 1:00 PM · 🔁 · ⏳ sin
+  programar. 🎵 Ponle música en IG y TikTok
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff390568be43ba1725e8b644@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
+DTSTART:20270107T013000Z
+DTEND:20270107T014500Z
+SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
+DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
+ ado: no se publicó el mar 15-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
+ onle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la
+  app.
+CATEGORIES:Outer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin progra
+ mar. 🎵 Ponle música en IG y TikTok
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e0bafb904eaaf789ad14c843@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
+DTSTART:20270107T190000Z
+DTEND:20270107T191500Z
+SUMMARY:🖼️ Outer · Carrusel 1:00 PM · 🔁 · ⏳ sin programar
+DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
+ ado: no se publicó el mié 23-dic 1:00 PM (reprogramación 1 de 2)\n🎵 
+ Ponle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en l
+ a app.
+CATEGORIES:Outer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 15 min: 🖼️ Outer · Carrusel 1:00 PM · 🔁 · ⏳ sin
+  programar. 🎵 Ponle música en IG y TikTok
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:943ef010408fa952c4bab61d@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
+DTSTART:20270108T013000Z
+DTEND:20270108T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM · ⏳ sin programar
 DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🎵 Ponle mú
  sica en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la app.
@@ -1661,10 +1739,10 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0551b9712f78f56f4eb91210@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
-DTSTART:20270106T013000Z
-DTEND:20270106T014500Z
+UID:8dec7b5636d163aafbabb407@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
+DTSTART:20270109T013000Z
+DTEND:20270109T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
 DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
  ado: no se publicó el vie 18-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
@@ -1681,15 +1759,94 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2dbb7ae0943da03db4f36c7c@contenido-outer-alpha
-DTSTAMP:20261223T170209Z
-DTSTART:20270107T013000Z
-DTEND:20270107T014500Z
+UID:e923d59d0823cac4237fe79c@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
+DTSTART:20270110T013000Z
+DTEND:20270110T014500Z
 SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
 DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
  ado: no se publicó el dom 20-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
  onle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la
   app.
+CATEGORIES:Outer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin progra
+ mar. 🎵 Ponle música en IG y TikTok
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e0f1746165a5b14c37ebb6e4@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
+DTSTART:20270111T013000Z
+DTEND:20270111T014500Z
+SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
+DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
+ ado: no se publicó el lun 21-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
+ onle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la
+  app.
+CATEGORIES:Outer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin progra
+ mar. 🎵 Ponle música en IG y TikTok
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2ca5a633af2550bc1be65ac4@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
+DTSTART:20270112T013000Z
+DTEND:20270112T014500Z
+SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
+DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
+ ado: no se publicó el mar 22-dic 7:30 PM (reprogramación 1 de 2)\n🎵 P
+ onle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la
+  app.
+CATEGORIES:Outer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin progra
+ mar. 🎵 Ponle música en IG y TikTok
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7e1256bc173cb68cdc31d1f9@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
+DTSTART:20270113T013000Z
+DTEND:20270113T014500Z
+SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
+DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG + TikTok\n🔁 Reprogram
+ ado: no se publicó el mié 23-dic 7:30 PM (reprogramación 1 de 2)\n🎵 
+ Ponle música en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en l
+ a app.
+CATEGORIES:Outer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 15 min: 🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin progra
+ mar. 🎵 Ponle música en IG y TikTok
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6e8d7cbadd1c7518a1f85f86@contenido-outer-alpha
+DTSTAMP:20261224T032004Z
+DTSTART:20270114T013000Z
+DTEND:20270114T014500Z
+SUMMARY:🎬 Outer · Reel 7:30 PM · 🔁 · ⏳ sin programar
+DESCRIPTION:Estado: ⏳ Falta programar\nRedes: IG\n🔁 Reprogramado: no s
+ e publicó el sáb 5-dic 12:30 PM (reprogramación 1 de 2)\n🎵 Ponle mú
+ sica en IG y TikTok\nCaption y archivo: en Telegram (/hoy) o en la app.
 CATEGORIES:Outer
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
