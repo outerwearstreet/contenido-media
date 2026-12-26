@@ -74,6 +74,10 @@
   input:focus, textarea:focus { border-color: var(--acc); }
   input:disabled, textarea:disabled, button:disabled { opacity: .6; }
   .err { color: var(--err); font-size: 13px; margin-top: 4px; }
+  .sugs { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-size: 14px; }
+  .sug { flex: 1; border: 1px dashed var(--acc); border-radius: 10px; padding: 11px 8px; background: none; color: inherit; font: inherit; font-size: 16px; font-weight: 600; }
+  .sug.si { border-style: solid; border-width: 2px; }
+  .sug-no { font-size: 13px; opacity: .7; margin: 0 0 8px; }
   /* (12-nov tarde) cuenta fija arriba mientras bajas: el botón de Telegram se tapa con el teclado */
   .cuenta { position: sticky; top: 0; z-index: 4; background: var(--bg); color: var(--hint); font-size: 14px; font-weight: 600;
     padding: 8px 2px; margin: -4px 0 10px; border-bottom: 1px solid var(--sec); }
@@ -130,7 +134,8 @@
   var PRENDAS = (q.get('p') || '').split(',').map(function (x) {
     var a = x.split('.');
     return {pid: (a[0] || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40), n: Math.min(parseInt(a[1] || '0', 10) || 0, MAX_FOTOS),
-            vista: (a[2] || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40), cerca: (a[3] || '').replace(/[^1-9]/g, '').slice(0, 9)};
+            vista: (a[2] || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40), cerca: (a[3] || '').replace(/[^1-9]/g, '').slice(0, 9),
+            sug: a.length > 4 ? a[4].split('-').map(Number).filter(okQ).slice(0, 2) : null};      // (26-dic) null = no viene · [] = sin sugerencia
   }).filter(function (x) { return x.pid && x.n; }).slice(0, 150);
   var FOTO = {};                                  // 'pid:k' → url de la vista ('' si no hay)
   var CERCA = {};                                 // 'pid:k' → true si es foto de cerca
@@ -141,7 +146,7 @@
       if (p.cerca.indexOf(String(k)) >= 0) { CERCA[r] = true; d.push(r); }
     }
     if (d.length === f.length) d = [];            // nunca deja una prenda sin fotos por esto
-    return {f: f, d: d, q: '', a: false, x: ''};
+    return {f: f, d: d, q: '', a: false, x: '', s: p.sug};      // s NUNCA llena q solo: hace falta el toque de Endy
   });
   function firma(ts) {                            // (12-nov) lo que cuenta de la ficha: fotos, quitadas, precio, arreglar, nota
     return JSON.stringify(ts.map(function (t) {
@@ -305,6 +310,22 @@
         if (okQ(num(t.q))) { box.classList.remove('falta'); var e = box.querySelector('.err'); if (e) e.remove(); }
         guardarBorrador(); actualizar();
       });
+      if (!enviado && t.s && t.s.length) {              // (26-dic) un toque = usar ese precio sugerido
+        var sg = document.createElement('div'); sg.className = 'sugs';
+        var st = document.createElement('span'); st.textContent = t.s.length > 1 ? 'Sugeridos:' : 'Sugerido:'; sg.appendChild(st);
+        var pinta = function () { [].forEach.call(sg.querySelectorAll('button'), function (b) {
+          var si = num(t.q) === +b.dataset.q; b.classList.toggle('si', si); b.textContent = (si ? '✓ Q' : 'Q') + b.dataset.q; }); };
+        t.s.forEach(function (v) {
+          var b = document.createElement('button'); b.type = 'button'; b.className = 'sug'; b.dataset.q = v;
+          b.onclick = function () { t.q = b.dataset.q; toque(); cambio(i); };
+          sg.appendChild(b);
+        });
+        pinta(); inp.addEventListener('input', pinta);
+        box.appendChild(sg);
+      } else if (!enviado && t.s) {
+        var sn = document.createElement('div'); sn.className = 'sug-no'; sn.textContent = 'Sin sugerencia: hay pocas parecidas';
+        box.appendChild(sn);
+      }
       box.appendChild(pr);
       if (falta) { var e = document.createElement('div'); e.className = 'err'; e.textContent = 'Falta el precio'; box.appendChild(e); }
     } else {
@@ -356,6 +377,7 @@
     var a = tarjetas[i - 1], b = tarjetas[i];
     if (quedan(a).length + quedan(b).length > MAX_FOTOS) return;
     a.d = (a.d || []).concat(b.d || []);
+    a.s = null;                                   // ya no es la misma prenda: el sugerido no vale
     a.f = a.f.concat(b.f); if (!a.q) a.q = b.q; a.a = a.a && b.a; a.x = a.x || b.x;
     tarjetas.splice(i, 1);
     dibujar(); guardarBorrador();
