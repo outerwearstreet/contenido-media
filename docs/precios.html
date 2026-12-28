@@ -33,6 +33,8 @@
   .aviso.mal { background: rgba(217, 48, 37, .1); color: var(--err); }
   .todas { display: flex; gap: 8px; align-items: center; background: var(--sec); border-radius: 12px; padding: 10px;
     margin-bottom: 14px; }
+  #sug-todas { display: none; width: 100%; border: 0; border-radius: 12px; padding: 13px 12px; margin: 0 0 10px;
+    background: var(--acc); color: var(--acc-tx); font: inherit; font-weight: 600; }
   .todas span { font-size: 13px; color: var(--hint); flex: 1 1 auto; }
   .todas button { border: 0; border-radius: 10px; padding: 10px 12px; background: var(--acc); color: var(--acc-tx);
     font-size: 14px; flex: 0 0 auto; }
@@ -95,6 +97,24 @@
     color: #ddd; font-size: 13px; }
   #enviar { position: fixed; left: 16px; right: 16px; bottom: 16px; padding: 14px; border: 0; border-radius: 12px;
     background: var(--acc); color: var(--acc-tx); font-size: 16px; font-weight: 600; display: none; z-index: 5; }
+  /* (27-dic) lista corta para revisar los precios antes de mandar */
+  #lista-fin { position: fixed; inset: 0; background: var(--bg); display: none; flex-direction: column; z-index: 10; }
+  #lista-fin.on { display: flex; }
+  #lista-fin .lf-cab { padding: 14px 16px 8px; }
+  #lista-fin h2 { font-size: 19px; margin: 0 0 4px; }
+  #lista-fin .lf-sub { color: var(--hint); font-size: 14px; }
+  #lista-fin .lf-raro { color: var(--arr); font-weight: 600; font-size: 15px; margin-top: 6px; }
+  #lf-filas { flex: 1 1 auto; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: 0 16px; }
+  .lf { display: flex; align-items: center; gap: 12px; width: 100%; padding: 7px 8px; border: 0; border-bottom: 1px solid var(--sec);
+    background: transparent; color: var(--tx); font: inherit; text-align: left; }
+  .lf .lf-n { flex: 0 0 26px; font-weight: 700; } .lf img { flex: 0 0 44px; width: 44px; height: 54px; object-fit: contain; background: #fff; border-radius: 6px; }
+  .lf .lf-tx { flex: 1 1 auto; font-size: 13px; color: var(--hint); min-width: 0; } .lf .lf-q { font-size: 19px; font-weight: 700; white-space: nowrap; }
+  .lf.raro { background: rgba(176, 96, 0, .14); border-radius: 10px; } .lf.raro .lf-tx, .lf.raro .lf-q { color: var(--arr); }
+  .lf input { width: 96px; font-size: 19px; padding: 8px; border-radius: 10px; border: 2px solid var(--acc); background: var(--bg); color: var(--tx); }
+  .lf .lf-listo { border: 0; border-radius: 10px; padding: 10px 12px; font-size: 15px; font-weight: 600; background: var(--acc); color: var(--acc-tx); }
+  .lf-pie { display: flex; gap: 10px; padding: 12px 16px calc(14px + env(safe-area-inset-bottom)); }
+  .lf-pie button { flex: 1 1 0; padding: 14px 8px; border: 0; border-radius: 12px; font-size: 16px; font-weight: 600; background: var(--sec); color: var(--tx); }
+  .lf-pie #lf-si { background: var(--acc); color: var(--acc-tx); } .lf-pie #lf-si:disabled { opacity: .4; }
 </style>
 </head>
 <body>
@@ -108,12 +128,18 @@
     <input type="number" id="todas-q" inputmode="numeric" enterkeyhint="done" min="1" max="20000" placeholder="Q">
     <button type="button" id="todas-b">Poner</button>
   </div>
+  <button type="button" id="sug-todas">Usar el sugerido en todas</button>
   <div class="cuenta" id="cuenta"></div>
   <div id="lista"></div>
 </main>
 </div>
 <div id="grande"><button type="button" class="cerrar" id="cerrar-foto">✕ Cerrar</button><img alt="">
   <div class="pie">Toca la foto o «✕ Cerrar» para volver a la ficha</div></div>
+<div id="lista-fin">
+  <div class="lf-cab"><h2 id="lf-tit"></h2><div class="lf-sub" id="lf-sub"></div><div class="lf-raro" id="lf-raro"></div></div>
+  <div id="lf-filas"></div>
+  <div class="lf-pie"><button type="button" id="lf-no">Corregir</button><button type="button" id="lf-si">Sí, mandar</button></div>
+</div>
 <button id="enviar" type="button">Aprobar y mandar a la trabajadora</button>
 
 <script>
@@ -392,6 +418,15 @@
   };
   $('todas-q').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); $('todas-b').click(); } });
 
+  // (27-dic, Endy) el sugerido de un toque en todas las vacías. Lo que él ya escribió NO se cambia, y después puede
+  // escribir otro precio en cualquiera. Con dos sugeridos usa el primero (el más usado).
+  function porSugerir() { return tarjetas.filter(function (t) { return !t.a && !vacia(t) && !String(t.q || '').trim() && t.s && t.s.length; }); }
+  $('sug-todas').onclick = function () {
+    if (enviado) return;
+    porSugerir().forEach(function (t) { t.q = String(t.s[0]); });
+    soltar(); toque(); dibujar(); guardarBorrador(); actualizar();
+  };
+
   function cuenta() {
     var con = 0, arr = 0, falta = [], vac = 0, fq = 0;
     tarjetas.forEach(function (t, i) {
@@ -424,7 +459,9 @@
   }
   function actualizar() {
     if (enviado) return;
-    var c = cuenta();
+    var c = cuenta(), ns = porSugerir().length;
+    $('sug-todas').style.display = ns ? 'block' : 'none';
+    $('sug-todas').textContent = 'Usar el sugerido en todas (' + ns + ')';
     ponerBoton(texto());
     try {
       $('sub').textContent = tarjetas.length + ' prenda' + (tarjetas.length === 1 ? '' : 's') + '. Revisa las fotos, pon el precio ' +
@@ -444,7 +481,7 @@
   // ---------- una sola vez
   function bloquear(txt) {
     enviado = true;
-    $('todas').style.display = 'none';
+    $('todas').style.display = 'none'; $('sug-todas').style.display = 'none';
     $('cuenta').style.display = 'none';
     var y = app.scrollTop, lista = $('lista'); lista.innerHTML = '';
     tarjetas.forEach(function (t, i) { lista.appendChild(crearTarjeta(t, i)); });
@@ -497,6 +534,72 @@
     }
     if (!tarjetas.some(function (t) { return !vacia(t); })) { aviso('Quitaste todas las fotos. Recupera al menos una prenda.', 'mal'); return; }
     quitarAviso();
+    abrirLista();
+  }
+
+  // ---------- (27-dic, Endy: «que la enseñe por seguridad si yo me equivoqué») lista corta antes de mandar
+  var editando = -1;                      // fila que se está corrigiendo
+  function raro(t) {                      // → por qué se ve raro ('' = normal). Normal = los precios sugeridos de esa prenda
+    var v = num(t.q), s = (t.s || []).filter(okQ);
+    if (v < 75) return 'muy barato';
+    if (v > 600) return 'muy caro';
+    if (s.length && v < Math.min.apply(null, s) / 2) return 'menos de la mitad de lo normal (Q' + s.join(' o Q') + ')';
+    if (s.length && v > Math.max.apply(null, s) * 2) return 'más del doble de lo normal (Q' + s.join(' o Q') + ')';
+    return '';
+  }
+  function abrirLista() {
+    editando = -1; pintarLista();
+    $('lista-fin').classList.add('on'); $('lf-filas').scrollTop = 0;
+    if (tg && tg.MainButton) tg.MainButton.hide(); else $('enviar').style.display = 'none';
+    try { if (tg && tg.BackButton && ver('6.1')) tg.BackButton.show(); } catch (e) {}
+  }
+  function cerrarLista() {
+    editando = -1; $('lista-fin').classList.remove('on');
+    try { if (tg && tg.BackButton && ver('6.1')) tg.BackButton.hide(); } catch (e) {}
+    if (enviado) return;
+    dibujar();
+    if (tg && tg.MainButton) tg.MainButton.show(); else $('enviar').style.display = 'block';
+  }
+  function pintarLista() {
+    var c = cuenta(), raros = 0, cont = $('lf-filas'), y = cont.scrollTop;
+    cont.innerHTML = '';
+    tarjetas.forEach(function (t, i) {
+      if (vacia(t)) return;
+      var ed = editando === i, falta = !t.a && !okQ(num(t.q)), r = t.a || falta ? '' : raro(t);
+      if (r) raros++;
+      var f = document.createElement(ed || t.a ? 'div' : 'button'); f.className = 'lf' + (r || falta ? ' raro' : ''); f.id = 'lf-' + i;
+      if (f.tagName === 'BUTTON') f.type = 'button';
+      var n = document.createElement('span'); n.className = 'lf-n'; n.textContent = i + 1; f.appendChild(n);
+      var src = FOTO[quedan(t)[0]];
+      if (src) { var im = document.createElement('img'); im.alt = ''; im.src = src; im.onerror = function () { im.remove(); }; f.appendChild(im); }
+      var tx = document.createElement('span'); tx.className = 'lf-tx';
+      tx.textContent = t.a ? '🔧 Se aparta para arreglarla' : falta ? '⚠️ Falta el precio' : r ? '⚠️ ' + r : ''; f.appendChild(tx);
+      if (ed) {
+        var inp = document.createElement('input'); inp.type = 'number'; inp.inputMode = 'numeric'; inp.min = 1; inp.max = 20000; inp.value = t.q;
+        inp.setAttribute('enterkeyhint', 'done');
+        inp.oninput = function () { t.q = inp.value; guardarBorrador(); $('lf-si').disabled = true; };
+        inp.onkeydown = function (e) { if (e.key === 'Enter') { e.preventDefault(); editando = -1; pintarLista(); } };
+        var ok = document.createElement('button'); ok.type = 'button'; ok.className = 'lf-listo'; ok.textContent = 'Listo';
+        ok.onclick = function () { editando = -1; pintarLista(); };
+        f.appendChild(inp); f.appendChild(ok);
+      } else if (!t.a) {
+        var q = document.createElement('span'); q.className = 'lf-q'; q.textContent = falta ? 'Q—' : 'Q' + num(t.q); f.appendChild(q);
+        f.onclick = function () { editando = i; pintarLista(); var e = $('lf-' + i).querySelector('input'); e.focus(); try { e.select(); } catch (x) {} };
+      }
+      cont.appendChild(f);
+    });
+    cont.scrollTop = y;
+    $('lf-tit').textContent = '¿Mandar ' + c.con + ' prenda' + (c.con === 1 ? '' : 's') + ' a la trabajadora?';
+    $('lf-sub').textContent = 'Para corregir un precio, toca esa prenda.' + (c.arr ? ' ' + c.arr + ' se aparta' + (c.arr === 1 ? '' : 'n') + ' para arreglar.' : '') +
+      (c.fq ? ' ' + c.fq + ' foto' + (c.fq === 1 ? '' : 's') + ' quitada' + (c.fq === 1 ? '' : 's') + '.' : '') + ' Después ya no se puede cambiar.';
+    $('lf-raro').textContent = raros ? '⚠️ ' + (raros === 1 ? 'Hay 1 precio raro: míralo.' : 'Hay ' + raros + ' precios raros: míralos.') : '';
+    $('lf-si').disabled = editando >= 0 || c.falta.length > 0;       // con un precio a medias no se manda
+  }
+  $('lf-no').onclick = function () { soltar(); cerrarLista(); };
+  $('lf-si').onclick = function () { if (editando < 0 && !cuenta().falta.length) enviarYa(); };
+
+  function enviarYa() {
+    if (enviado || enviando) return;
     var quit = [];
     tarjetas.forEach(function (t) { quit = quit.concat(t.d || []); });
     var datos = {t: 'precios', v: 2, l: LOTE, h: HOJA, c: tarjetas.filter(function (t) { return !vacia(t); }).map(function (t) {
@@ -506,30 +609,21 @@
     })};
     if (quit.length) datos.d = quit;
     var json = JSON.stringify(datos);
-    if (new Blob([json]).size > 4000) { aviso('Las notas de «Arreglar» son muy largas: acórtalas un poco.', 'mal'); return; }
-    var pregunta = '¿Mandar ' + c.con + ' prenda' + (c.con === 1 ? '' : 's') + ' a la trabajadora' +
-      (c.arr ? ', apartar ' + c.arr + ' para arreglar' : '') + (c.fq ? ' y quitar ' + c.fq + ' foto' + (c.fq === 1 ? '' : 's') : '') +
-      '? Después ya no se puede cambiar.';
-    function seguir(si) {
-      if (!si || enviado || enviando) return;
-      enviando = true;
-      bloquear('✅ Ficha mandada. En unos minutos el bot te confirma y le llegan a la trabajadora.');
-      guardar(JSON.stringify(tarjetas), function () {
-        borrarBorrador();
-        if (tg && tg.sendData) tg.sendData(json); else alert('Abre esta ficha desde Telegram.');
-      });
-    }
-    try {
-      if (tg && tg.showConfirm && ver('6.2')) { tg.showConfirm(pregunta, seguir); return; }
-    } catch (e) {}
-    seguir(window.confirm(pregunta));
+    if (new Blob([json]).size > 4000) { cerrarLista(); aviso('Las notas de «Arreglar» son muy largas: acórtalas un poco.', 'mal'); return; }
+    enviando = true;
+    bloquear('✅ Ficha mandada. En unos minutos el bot te confirma y le llegan a la trabajadora.');
+    cerrarLista();
+    guardar(JSON.stringify(tarjetas), function () {
+      borrarBorrador();
+      if (tg && tg.sendData) tg.sendData(json); else alert('Abre esta ficha desde Telegram.');
+    });
   }
 
   if (tg) {
     tg.ready(); tg.expand();
     try { if (ver('7.7')) tg.disableVerticalSwipes(); } catch (e) {}        // deslizar no cierra la ficha
     try { if (ver('6.2')) tg.enableClosingConfirmation(); } catch (e) {}    // la X de Telegram pregunta antes de cerrar
-    try { if (tg.BackButton && ver('6.1')) tg.BackButton.onClick(cerrarFoto); } catch (e) {}
+    try { if (tg.BackButton && ver('6.1')) tg.BackButton.onClick(function () { if (grande.classList.contains('on')) cerrarFoto(); else if ($('lista-fin').classList.contains('on')) cerrarLista(); }); } catch (e) {}
     tg.MainButton.onClick(mandar);
   } else {
     $('enviar').onclick = mandar;
