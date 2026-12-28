@@ -162,7 +162,7 @@
   var app = $('app');
   function aviso(txt, tipo) { var a = $('aviso'); a.textContent = txt; a.className = 'aviso on ' + tipo; }
   function quitarAviso() { $('aviso').className = 'aviso'; }
-  function num(x) { var n = parseFloat(String(x).replace(',', '.')); return isFinite(n) ? Math.round(n) : NaN; }
+  function num(x) { var s = String(x).trim(), n = /^\d+(\.|[.,]\d{1,2})?$/.test(s) ? parseFloat(s.replace(',', '.')) : NaN; return isFinite(n) ? Math.round(n) : NaN; }
   function haptic(t) { try { if (tg && tg.HapticFeedback) tg.HapticFeedback.notificationOccurred(t); } catch (e) {} }
   function toque() { try { if (tg && tg.HapticFeedback) tg.HapticFeedback.selectionChanged(); } catch (e) {} }
   function okQ(v) { return v >= 1 && v <= 20000; }
